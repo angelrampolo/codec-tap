@@ -1,0 +1,44 @@
+{
+  "name": "escucha-tesis",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "start": "node --env-file-if-exists=.env server/index.mjs",
+    "test": "node tests/run.mjs",
+    "test:e2e": "playwright test",
+    "study:check": "node --env-file-if-exists=.env scripts/check-study.mjs",
+    "export:analysis": "node --env-file-if-exists=.env scripts/export-analysis.mjs",
+    "deploy:check": "node --env-file-if-exists=.env scripts/preflight.mjs",
+    "paquete:subir": "node --env-file-if-exists=.env scripts/subir-paquete.mjs",
+    "pruebas:produccion": "node --env-file-if-exists=.env.railway scripts/banco-pruebas-produccion.mjs",
+    "pruebas:navegador": "node --env-file-if-exists=.env.railway scripts/navegador-produccion.mjs",
+    "tablero": "node --env-file-if-exists=.env.railway scripts/tablero.mjs"
+  },
+  "dependencies": {
+    "@fontsource/dm-sans": "^5.3.0",
+    "@fontsource/instrument-serif": "^5.3.0",
+    "chart.js": "^4.4.7",
+    "express": "^5.3.0",
+    "lucide-react": "^1.66.0",
+    "pg": "^8.23.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.0",
+    "@electric-sql/pglite": "^0.5.14",
+    "@playwright/test": "^1.64.1",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^5.2.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.7"
+  }
+}

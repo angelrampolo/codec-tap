@@ -1,0 +1,27 @@
+{
+  "id": "ucuenca-codecs",
+  "version": "preparacion-1",
+  "status": "draft",
+  "title": "Escucha · Estudio de calidad de audio",
+  "contact": "",
+  "retentionPolicy": "",
+  "consentVersion": "1",
+  "protocolReviewed": false,
+  "minListenSeconds": 2,
+  "training": null,
+  "trials": [],
+  "protocol": {
+    "listenMode": "minimum",
+    "require100": false,
+    "storeTraining": true,
+    "accessMode": "invitation",
+    "randomization": "shuffle",
+    "trialsPerSession": null,
+    "retentionDays": null,
+    "quality": {
+      "enabled": true,
+      "referenceMinimum": 90,
+      "maximumLowFraction": 0.15
+    }
+  }
+}

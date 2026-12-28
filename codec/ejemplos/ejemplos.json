@@ -1,0 +1,5 @@
+{
+  "voz_48k.wav": { "nombre": "Voz (fragmento 1 de la prueba de escucha)", "descripcion": "10 s, grabación original a 48 kHz, banda completa", "duracion_s": 10, "tipo": "voz" },
+  "musica.wav": { "nombre": "Música (fragmento 4 de la prueba de escucha)", "descripcion": "10 s, grabación original a 48 kHz, banda completa", "duracion_s": 10, "tipo": "musica" },
+  "voz_es.wav": { "nombre": "Voz en español (16 kHz)", "descripcion": "Locución de 8,6 s grabada a 16 kHz: no tiene contenido sobre 8 kHz", "duracion_s": 8.6, "tipo": "voz" }
+}

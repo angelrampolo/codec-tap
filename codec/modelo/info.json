@@ -1,0 +1,139 @@
+{
+ "ancho": "c64",
+ "canales": [
+  64,
+  128,
+  256,
+  512,
+  512
+ ],
+ "lat": 128,
+ "n_q": 32,
+ "parametros": 23127812,
+ "submuestreo_total": 320,
+ "tramas_latentes_por_s": 75.0,
+ "kbps_por_codebook": 0.75,
+ "pasos": 300000,
+ "inicio_gan": 20000,
+ "lote": 32,
+ "bandas": [
+  "0-1.5kHz",
+  "1.5-3kHz",
+  "3-6kHz",
+  "6-12kHz"
+ ],
+ "s_por_paso": {
+  "mel": 0.05770254135131836,
+  "gan": 0.2797199487686157
+ },
+ "velocidad": {
+  "gpu": {
+   "codificar": {
+    "ms_por_10s": 8.693061769008636,
+    "veces_tiempo_real": 1150.3426831327356
+   },
+   "decodificar": {
+    "ms_por_10s": 4.608776420354843,
+    "veces_tiempo_real": 2169.7732951059647
+   }
+  },
+  "cpu": {
+   "codificar": {
+    "ms_por_10s": 603.3612750470638,
+    "veces_tiempo_real": 16.57381806484013
+   },
+   "decodificar": {
+    "ms_por_10s": 783.6700975894928,
+    "veces_tiempo_real": 12.760471569298367
+   }
+  },
+  "hilos_cpu": 8
+ },
+ "horas_entrenamiento": 21.588319986661276,
+ "dispositivo": "cuda",
+ "gpu": "NVIDIA A100-SXM4-40GB",
+ "prob_fuente": {
+  "voz_es": 0.25,
+  "voz_en": 0.25,
+  "musica_fma": 0.35,
+  "musdb": 0.15
+ },
+ "datos": {
+  "voz_es_train": {
+   "elementos": 16772,
+   "horas": 25.691319768518518
+  },
+  "voz_es_val": {
+   "elementos": 200,
+   "horas": 0.3166103703703704
+  },
+  "voz_es_test": {
+   "elementos": 132,
+   "horas": 0.21543314814814815
+  },
+  "voz_en_train": {
+   "elementos": 39589,
+   "horas": 36.999712361111115
+  },
+  "voz_en_val": {
+   "elementos": 80,
+   "horas": 0.12495203703703704
+  },
+  "voz_en_test": {
+   "elementos": 80,
+   "horas": 0.12332123842592592
+  },
+  "musica_fma_train": {
+   "elementos": 5427,
+   "horas": 45.2069887962963
+  },
+  "musica_fma_val": {
+   "elementos": 40,
+   "horas": 0.33321447916666663
+  },
+  "musica_fma_test": {
+   "elementos": 80,
+   "horas": 0.666385775462963
+  },
+  "musdb_train": {
+   "elementos": 480,
+   "horas": 30.37067962962963
+  },
+  "musdb_val": {
+   "elementos": 4,
+   "horas": 0.03333333333333333
+  },
+  "musdb_test": {
+   "elementos": 250,
+   "horas": 2.0833333333333335
+  }
+ },
+ "etapa": "3g",
+ "modelo_base": "resultados_3c_completo/c64/modelo_3c_c64.pt",
+ "sha256_base": "685540f606e826441f578257e08896f488c385aa406e8bba09a1305402dcc6f6",
+ "sha256": "355a96824c1ec469012a746b5e2b355488b515d9685a94ae165e28f4195f2419",
+ "extension": {
+  "codebooks_nuevos": [
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32
+  ],
+  "metodo": "k-means por lotes sobre el residuo, modelo congelado",
+  "vectores": 1048576,
+  "iteraciones": 30,
+  "semilla": 3
+ }
+}

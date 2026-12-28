@@ -1,0 +1,148 @@
+/* Shared enhancements, followed by layouts designed for touch and narrow screens. */
+.exit-short { display: none; }
+.score-number {
+  width: 54px; min-width: 54px; min-height: 44px; padding: 5px 3px;
+  border: 1px solid #cbd5bf; border-radius: 6px; background: #f8faf4;
+  color: #304b2d; text-align: center; font-size: 18px; font-weight: 500;
+  font-variant-numeric: tabular-nums; appearance: textfield; -moz-appearance: textfield;
+}
+.score-number::placeholder { color: #637255; opacity: 1; }
+.score-number::-webkit-inner-spin-button, .score-number::-webkit-outer-spin-button { appearance: none; margin: 0; }
+.transport-status { display: flex; justify-content: space-between; gap: 10px; color: #596c4e; font-size: 10px; padding-top: 10px; }
+.player-dock { background: #fff; }
+.offline-banner { background: #faf1dd; color: #735726; font-size: 13px; line-height: 1.6; display: flex; align-items: center; justify-content: center; gap: 10px; padding: 12px 20px; }
+.version-row { scroll-margin-block: 230px 100px; }
+.flow-inner .flow-label { display: inline; }
+
+@media (max-width: 760px) {
+  :root { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  .header-inner, .home-main, .app-main { padding-inline: max(16px, env(safe-area-inset-left)) max(16px, env(safe-area-inset-right)); }
+  .site-header { height: 72px; }
+  .header-inner { gap: 10px; }
+  .brand { font-size: 26px; }
+  .header-inner nav { gap: 8px; }
+  .nav-link { min-width: 44px; min-height: 44px; justify-content: center; padding: 8px; }
+  .nav-link span, .exit-label { display: none; }
+  .nav-link svg { width: 20px; height: 20px; }
+  .exit-short { display: inline; }
+  .exit-button { min-width: 48px; min-height: 44px; justify-content: center; padding: 8px; font-size: 13px; }
+  .flow-inner { padding: 12px 16px; gap: 10px; }
+  .flow-inner ol { gap: 8px; }
+  .flow-inner li { gap: 7px; font-size: 12px; }
+  .flow-inner li:not(.active) .flow-label { display: none; }
+  .flow-inner li>span:first-child { width: 26px; height: 26px; font-size: 10px; }
+  .preview-tag { font-size: 11px; padding: 5px 8px; }
+  .eyebrow, .hero-copy .eyebrow { font-size: 10px; letter-spacing: 1px; }
+  .hero { padding-top: 32px; }
+  .hero h1 { font-size: clamp(52px, 16vw, 72px); }
+  .hero-description { font-size: 16px; }
+  .hero-actions { flex-wrap: wrap; gap: 16px; }
+  .hero-actions .primary { font-size: 15px; min-height: 52px; }
+  .hero-meta { gap: 10px 16px; flex-wrap: wrap; font-size: 12px; }
+  .small-note, .hero-actions .small-note { font-size: 12px; }
+  .draft-note { font-size: 12px; align-items: flex-start; }
+  .draft-note .status-dot { margin-top: 8px; }
+  .how-steps h3 { font-size: 15px; }
+  .how-steps p, .research-strip p span, .site-footer { font-size: 13px; }
+  .research-strip p strong { font-size: 14px; }
+  .research-strip .text-link, .site-footer button { min-height: 44px; font-size: 12px; }
+  .research-strip { padding: 16px; }
+  .research-strip .text-link { margin-left: 48px; }
+  .page-intro h1 { font-size: clamp(42px, 11vw, 52px); }
+  .page-intro>p { font-size: 14px; }
+  .quiet-card p { font-size: 13px; }
+  .quiet-card h3 { font-size: 14px; }
+  .preparation-card, .review-card { padding: 20px 16px; }
+  .check-row { padding: 14px 12px; }
+  .check-row strong { font-size: 14px; }
+  .check-row small, .consent label, .preparation-card .muted { font-size: 13px; }
+  .field-label { font-size: 13px; flex-wrap: wrap; }
+  select, .region input { font-size: 16px; min-height: 44px; }
+  .consent .text-link { font-size: 12px; min-height: 44px; margin-left: 31px; }
+  .primary, .secondary { min-height: 48px; font-size: 14px; }
+  .card-footnote { font-size: 11px; }
+  .test-layout { padding-top: 22px; }
+  .test-sidebar { display: grid; grid-template-columns: 1fr auto; column-gap: 15px; padding-bottom: 18px; }
+  .test-sidebar>.eyebrow, .test-sidebar h1, .test-sidebar>p { grid-column: 1 / -1; }
+  .test-sidebar h1 { font-size: clamp(34px, 9.5vw, 42px); margin: 10px 0; }
+  .test-sidebar>p { font-size: 13px; line-height: 1.6; }
+  .sidebar-progress { margin: 14px 0 0; padding: 10px 0 0; }
+  .sidebar-progress>span { font-size: 10px; }
+  .help-link { padding: 10px 0; font-size: 12px; align-self: end; min-height: 44px; }
+  .listening-card { padding: 18px 12px 0; border-radius: 10px; position: relative; }
+  .listening-card-top h2 { font-size: 18px; line-height: 1.35; }
+  .listening-card-top .eyebrow { font-size: 10px; }
+  .duration-tag { font-size: 11px; }
+  .preview-inline { font-size: 12px; align-items: flex-start; line-height: 1.5; }
+  .preview-inline svg { margin-top: 2px; }
+  .player-dock { position: sticky; top: 0; z-index: 5; padding: 10px 0; margin: -1px 0 0; border-bottom: 1px solid #dce3d3; }
+  .original-player { padding: 10px; gap: 10px; }
+  .play-original { width: 44px; height: 44px; }
+  .original-title strong { font-size: 14px; }
+  .original-title span { font-size: 10px; }
+  .original-player .wave { min-width: 20px; }
+  .transport { padding: 8px 0 0; border-bottom: 0; }
+  .timeline { font-size: 11px; gap: 8px; }
+  .timeline input { height: 5px; margin-block: 15px; }
+  .timeline input::-webkit-slider-thumb { width: 15px; height: 15px; }
+  .timeline input::-moz-range-thumb { width: 15px; height: 15px; }
+  .transport-tools { margin-top: 0; gap: 6px; flex-wrap: wrap; }
+  .tool-button { font-size: 11px; min-height: 44px; min-width: 40px; padding: 8px; }
+  .volume input { width: 53px; height: 26px; }
+  .region { margin-left: 4px; font-size: 11px; }
+  .region summary { min-height: 44px; display: flex; align-items: center; }
+  .region>div { top: 44px; width: 218px; }
+  .region input { width: 86px; }
+  .transport-status { font-size: 11px; padding-top: 2px; }
+  .transport-status>span:last-child { display: none; }
+  .versions-heading { gap: 10px; align-items: flex-start; }
+  .versions-heading h3 { font-size: 15px; line-height: 1.5; }
+  .versions-heading>span { font-size: 11px; white-space: nowrap; padding-top: 3px; }
+  .rating-hint { font-size: 12px; }
+  .rating-scale { margin: 17px 0 10px; font-size: 10px; }
+  .versions { gap: 10px; }
+  .version-row { gap: 9px; padding: 12px 8px; min-height: 88px; }
+  .version-play { min-width: 44px; min-height: 48px; margin: 0; gap: 6px; }
+  .rating-control { padding-top: 3px; }
+  .rating-control input { height: 6px; margin-block: 14px 12px; touch-action: pan-y; }
+  .rating-control input::-webkit-slider-thumb { width: 24px; height: 24px; }
+  .rating-control input::-moz-range-thumb { width: 18px; height: 18px; }
+  .row-subtext { font-size: 10px; gap: 5px; flex-wrap: wrap; }
+  .score-number { width: 48px; min-width: 48px; min-height: 48px; font-size: 17px; }
+  .panel-bottom { position: sticky; bottom: 0; z-index: 6; margin: 16px -12px 0; padding: 12px 12px max(12px, env(safe-area-inset-bottom)); background: #fff; border-radius: 0 0 10px 10px; box-shadow: 0 -6px 18px #173b3208; display: grid; grid-template-columns: 1fr; gap: 8px; }
+  .panel-bottom>p { font-size: 12px; max-width: none; }
+  .panel-bottom .primary { width: 100%; margin: 0; font-size: 14px; min-height: 48px; }
+  .review-row { gap: 12px; }
+  .review-row h3 { font-size: 15px; }
+  .review-row p, .review-note { font-size: 12px; }
+  .review-row .secondary { min-height: 44px; font-size: 12px; }
+  .thanks>p { font-size: 14px; }
+  .thanks .primary { font-size: 14px; }
+  .receipt { font-size: 12px; }
+  .dialog-content p, .dialog-content dl { font-size: 14px; }
+  .dialog-close { min-width: 44px; min-height: 44px; }
+  .toast { bottom: max(16px, env(safe-area-inset-bottom)); width: calc(100% - 32px); max-width: 480px; font-size: 13px; }
+}
+
+@media (max-width: 360px) {
+  .brand { font-size: 24px; }
+  .header-inner nav { gap: 2px; }
+  .versions-heading { flex-direction: column; gap: 0; }
+  .transport-tools { gap: 3px; }
+  .tool-button { padding: 6px; }
+  .volume { margin-left: auto; }
+  .region { width: 100%; margin: 0; }
+  .region summary { min-height: 32px; }
+  .region>div { top: 32px; }
+  .version-row { gap: 7px; }
+  .rating-scale { font-size: 9px; }
+}
+
+@media (max-height: 520px) and (max-width: 950px) {
+  .player-dock, .panel-bottom { position: static; }
+  .test-layout { grid-template-columns: 1fr; display: block; }
+  .test-sidebar { padding-bottom: 20px; }
+  .test-sidebar h1 br { display: none; }
+  .sidebar-progress, .sidebar-tip, .test-sidebar .demo-aside { display: none; }
+  .test-sidebar>p { max-width: none; }
+}

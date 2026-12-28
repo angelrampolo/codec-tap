@@ -1,0 +1,81 @@
+{
+  "id": "ucuenca-codecs",
+  "version": "piloto-REEMPLAZAR",
+  "status": "draft",
+  "title": "Escucha · Estudio de calidad de audio",
+  "contact": "",
+  "retentionPolicy": "",
+  "consentVersion": "1",
+  "protocolReviewed": false,
+  "minListenSeconds": 2,
+  "training": {
+    "id": "practica-01",
+    "title": "Conoce las versiones",
+    "category": "Práctica",
+    "reference": "practica/original.wav",
+    "conditions": [
+      {
+        "id": "codec-01",
+        "label": "Códec por definir",
+        "role": "codec",
+        "file": "practica/codec-01.wav",
+        "systemId": "sistema-por-definir"
+      },
+      {
+        "id": "anchor-35",
+        "label": "Ancla 3,5 kHz",
+        "role": "anchor35",
+        "file": "practica/ancla35.wav"
+      },
+      {
+        "id": "anchor-70",
+        "label": "Ancla 7 kHz",
+        "role": "anchor70",
+        "file": "practica/ancla70.wav"
+      }
+    ]
+  },
+  "trials": [
+    {
+      "id": "voz-01",
+      "title": "Un fragmento de voz",
+      "category": "Voz",
+      "reference": "voz-01/original.wav",
+      "conditions": [
+        {
+          "id": "codec-01",
+          "label": "Códec por definir",
+          "role": "codec",
+          "file": "voz-01/codec-01.wav",
+          "systemId": "sistema-por-definir"
+        },
+        {
+          "id": "anchor-35",
+          "label": "Ancla 3,5 kHz",
+          "role": "anchor35",
+          "file": "voz-01/ancla35.wav"
+        },
+        {
+          "id": "anchor-70",
+          "label": "Ancla 7 kHz",
+          "role": "anchor70",
+          "file": "voz-01/ancla70.wav"
+        }
+      ]
+    }
+  ],
+  "protocol": {
+    "listenMode": "minimum",
+    "require100": false,
+    "storeTraining": true,
+    "accessMode": "open",
+    "randomization": "shuffle",
+    "trialsPerSession": null,
+    "retentionDays": null,
+    "quality": {
+      "enabled": false,
+      "referenceMinimum": 90,
+      "maximumLowFraction": 0.15
+    }
+  }
+}
