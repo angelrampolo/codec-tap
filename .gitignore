@@ -1,0 +1,15 @@
+node_modules/
+dist/
+release/
+test-results/
+playwright-report/
+exports/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pt
+*.log
+*.bak*
+plataforma/audio/*
+!plataforma/audio/.gitkeep
